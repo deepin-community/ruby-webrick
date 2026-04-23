@@ -1,3 +1,14 @@
+ruby-webrick (1.7.0-2+deb11u1) bullseye-security; urgency=high
+
+  * Team upload.
+  * Fix CVE-2025-6442: HTTP Request Smuggling vulnerability
+    - Disallow bare CR, LF, NUL in header and request lines
+    - Tighten parsing of request lines to only allow single spaces
+    - Require CRLF line endings in request line and headers
+    - Patch from upstream commit ee60354bcb84ec33b9245e1d1aa6e1f7e8132101
+
+ -- Security Team <security@deepin.org>  Thu, 23 Apr 2026 23:35:00 +0800
+
 ruby-webrick (1.7.0-2) unstable; urgency=medium
 
   * Source-only upload to comply with migration rules to testing 
